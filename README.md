@@ -1,1 +1,19 @@
 # practica-01-daw-rehecha
+
+Empezamos con la creación de la instancia EC2 de AWS. Se introduce el nombre de la instancia y el tipo de imagen (Ubuntu).
+![CreacionInstancia1](images/CreacionInstancia1.png)
+
+Se asigna su tipo como t3.small y se le asigna un par de claves Vockey.
+![CreacionInstancia2](images/CreacionInstancia2.png)
+
+Se configuran los puertos que estarán abiertos para poder conectarnos por SSH y para acceder por HTTP/HTTPS.
+![CreacionInstancia3](images/CreacionInstancia3.png)
+
+Se crea una dirección elástica:
+![DireccionElastica1](images/DireccionElastica1.png)
+
+Seleccionamos dicha dirección:
+![DireccionElastica2](images/DireccionElastica2.png)
+
+Asignamos la dirección elástica:
+![DireccionElastica3](images/DireccionElastica3.png)
