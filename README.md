@@ -17,3 +17,6 @@ Seleccionamos dicha dirección:
 
 Asignamos la dirección elástica:
 ![DireccionElastica3](images/DireccionElastica3.png)
+
+Se comprueba que la dirección está asociada a la instancia.
+![DireccionElastica4](images/DireccionElastica4.png)
