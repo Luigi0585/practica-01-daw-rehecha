@@ -20,3 +20,9 @@ Asignamos la dirección elástica:
 
 Se comprueba que la dirección está asociada a la instancia.
 ![DireccionElastica4](images/DireccionElastica4.png)
+
+000-default.conf es el archivo de configuración del VirtualHost de Apache. Se deja activada la directiva AllowOverride All dentro de /var/www/html para que luego funcione el control de acceso con .htaccess sin tener que tocarlo de nuevo (CONSULTAR EL ARCHIVO).
+
+index.php comprueba desde el navegador que Apache interpreta correctamente el código PHP (CONSULTAR EL ARCHIVO).
+
+En install_lamp.sh, se incluyen las instrucciones de la instalación de Apache, MySQL Server y PHP, la copia de la configuración y el reinicio del servidor web (CONSULTAR EL ARCHIVO).
