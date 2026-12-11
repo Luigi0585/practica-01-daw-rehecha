@@ -26,3 +26,9 @@ Se comprueba que la dirección está asociada a la instancia.
 index.php comprueba desde el navegador que Apache interpreta correctamente el código PHP (CONSULTAR EL ARCHIVO).
 
 En install_lamp.sh, se incluyen las instrucciones de la instalación de Apache, MySQL Server y PHP, la copia de la configuración y el reinicio del servidor web (CONSULTAR EL ARCHIVO).
+
+Dentro del archivo config se introducen algunos datos de la instancia, junto a la dirección del archivo vockey.pem.
+![configMod](images/ConfigMod.png)
+
+Dentro de la terminal, empezamos con el despliegue de la pila LAMP, conectando a la instancia por SSH:
+![pila1](images/pila1.png)
