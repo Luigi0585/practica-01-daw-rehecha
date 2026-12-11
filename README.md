@@ -30,5 +30,14 @@ En install_lamp.sh, se incluyen las instrucciones de la instalación de Apache, 
 Dentro del archivo config se introducen algunos datos de la instancia, junto a la dirección del archivo vockey.pem.
 ![configMod](images/ConfigMod.png)
 
-Dentro de la terminal, empezamos con el despliegue de la pila LAMP, conectando a la instancia por SSH:
+Dentro de la terminal, empezamos con el despliegue de la pila LAMP, conectando a la instancia por SSH.
 ![pila1](images/pila1.png)
+
+Se clona el repositorio.
+![pila2](images/pila2.png)
+
+Dentro de la carpeta de scripts del repositorio se ejecuta el script de instalación con el comando sudo bash install_lamp.sh (aunque otra forma de hacer la instalación es usar los comandos chmod +x install_lamp.sh   y    sudo ./install_lamp.sh).
+![pila3](images/pila3.png)
+
+Por último, se accede a la dirección de la instancia desde el navegador.
+![web](images/web.png)
